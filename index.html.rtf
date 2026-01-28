@@ -1,0 +1,589 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;\f1\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;\red70\green137\blue204;\red23\green24\blue24;\red140\green211\blue254;
+\red202\green202\blue202;\red109\green109\blue109;\red194\green126\blue101;\red109\green115\blue120;\red212\green212\blue212;
+\red113\green192\blue131;\red167\green197\blue152;\red183\green111\blue247;\red121\green121\blue121;\red24\green24\blue24;
+\red54\green192\blue160;\red246\green124\blue48;}
+{\*\expandedcolortbl;;\cssrgb\c33725\c61176\c83922;\cssrgb\c11765\c12157\c12549;\cssrgb\c61176\c86275\c99608;
+\cssrgb\c83137\c83137\c83137;\cssrgb\c50196\c50196\c50196;\cssrgb\c80784\c56863\c47059;\cssrgb\c50196\c52549\c54510;\cssrgb\c86275\c86275\c86275;
+\cssrgb\c50588\c78824\c58431;\cssrgb\c70980\c80784\c65882;\cssrgb\c77255\c54118\c97647;\cssrgb\c54902\c54902\c54902;\cssrgb\c12157\c12157\c12157;
+\cssrgb\c23922\c78824\c69020;\cssrgb\c98039\c56471\c24314;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww28600\viewh18000\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+<!DOCTYPE\cf4  html\cf2 >\cf5 \cb1 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 <\cf2 html\cf5  \cf4 lang\cf6 =\cf7 "fr"\cf6 >\cf5 \cb1 \
+\cf6 \cb3 <\cf2 head\cf6 >\cf5 \cb1 \
+\cb3     \cf6 <\cf2 meta\cf5  \cf4 charset\cf6 =\cf7 "UTF-8"\cf6 >\cf5 \cb1 \
+\cb3     \cf6 <\cf2 meta\cf5  \cf4 name\cf6 =\cf7 "viewport"\cf5  \cf4 content\cf6 =\cf7 "width=device-width, initial-scale=1.0"\cf6 >\cf5 \cb1 \
+\cb3     \cf6 <\cf2 title\cf6 >\cf5 ACQUA\'e9cologie - Webinar REUT Viticole\cf6 </\cf2 title\cf6 >\cf5 \cb1 \
+\cb3     \cf6 <\cf2 script\cf5  \cf4 src\cf6 =\cf7 "https://cdn.tailwindcss.com"\cf6 ></\cf2 script\cf6 >\cf5 \cb1 \
+\cb3     \cf6 <\cf2 link\cf5  \cf4 href\cf6 =\cf7 "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"\cf5  \cf4 rel\cf6 =\cf7 "stylesheet"\cf6 >\cf5 \cb1 \
+\cb3     \cf8 <!-- Markdown parsing for AI responses -->\cf5 \cb1 \
+\cb3     \cf6 <\cf2 script\cf5  \cf4 src\cf6 =\cf7 "https://cdn.jsdelivr.net/npm/marked/marked.min.js"\cf6 ></\cf2 script\cf6 >\cf5 \cb1 \
+\cb3     \cf6 <\cf2 link\cf5  \cf4 rel\cf6 =\cf7 "preconnect"\cf5  \cf4 href\cf6 =\cf7 "https://fonts.googleapis.com"\cf6 >\cf5 \cb1 \
+\cb3     \cf6 <\cf2 link\cf5  \cf4 rel\cf6 =\cf7 "preconnect"\cf5  \cf4 href\cf6 =\cf7 "https://fonts.gstatic.com"\cf5  \cf4 crossorigin\cf6 >\cf5 \cb1 \
+\cb3     \cf6 <\cf2 link\cf5  \cf4 href\cf6 =\cf7 "https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Lato:wght@300;400;700&display=swap"\cf5  \cf4 rel\cf6 =\cf7 "stylesheet"\cf6 >\cf5 \cb1 \
+\cb3     \cb1 \
+\cb3     \cf6 <\cf2 script\cf6 >\cf5 \cb1 \
+\cb3         tailwind\cf9 .\cf5 config \cf9 =\cf5  \cf9 \{\cf5 \cb1 \
+\cb3             theme\cf9 :\cf5  \cf9 \{\cf5 \cb1 \
+\cb3                 extend\cf9 :\cf5  \cf9 \{\cf5 \cb1 \
+\cb3                     colors\cf9 :\cf5  \cf9 \{\cf5 \cb1 \
+\cb3                         acqua\cf9 :\cf5  \cf9 \{\cf5 \cb1 \
+\cb3                             light\cf9 :\cf5  \cf10 '#e0f2fe'\cf9 ,\cf5  \cf8 /* Sky 100 */\cf5 \cb1 \
+\cb3                             main\cf9 :\cf5  \cf10 '#0ea5e9'\cf9 ,\cf5   \cf8 /* Sky 500 */\cf5 \cb1 \
+\cb3                             dark\cf9 :\cf5  \cf10 '#0369a1'\cf9 ,\cf5   \cf8 /* Sky 700 */\cf5 \cb1 \
+\cb3                             accent\cf9 :\cf5  \cf10 '#0d9488'\cf9 ,\cf5  \cf8 /* Teal 600 - cot\'e9 \'e9colo */\cf5 \cb1 \
+\cb3                             danger\cf9 :\cf5  \cf10 '#e11d48'\cf9 ,\cf5  \cf8 /* Red */\cf5 \cb1 \
+\cb3                         \cf9 \}\cf5 \cb1 \
+\cb3                     \cf9 \},\cf5 \cb1 \
+\cb3                     fontFamily\cf9 :\cf5  \cf9 \{\cf5 \cb1 \
+\cb3                         sans\cf9 :\cf5  \cf9 [\cf10 'Lato'\cf9 ,\cf5  \cf10 'sans-serif'\cf9 ],\cf5 \cb1 \
+\cb3                         heading\cf9 :\cf5  \cf9 [\cf10 'Montserrat'\cf9 ,\cf5  \cf10 'sans-serif'\cf9 ],\cf5 \cb1 \
+\cb3                     \cf9 \}\cf5 \cb1 \
+\cb3                 \cf9 \}\cf5 \cb1 \
+\cb3             \cf9 \}\cf5 \cb1 \
+\cb3         \cf9 \}\cf5 \cb1 \
+\cb3     \cf6 </\cf2 script\cf6 >\cf5 \cb1 \
+\
+\cb3     \cf6 <\cf2 style\cf6 >\cf5 \cb1 \
+\cb3         \cf2 body\cf5  \cf9 \{\cf5  \cf4 font-family:\cf5  \cf10 'Lato'\cf9 ,\cf5  \cf7 sans-serif\cf9 ;\cf5  \cf9 \}\cf5 \cb1 \
+\cb3         \cf2 h1\cf9 ,\cf5  \cf2 h2\cf9 ,\cf5  \cf2 h3\cf9 ,\cf5  \cf2 h4\cf9 ,\cf5  \cf2 .btn-font\cf5  \cf9 \{\cf5  \cf4 font-family:\cf5  \cf10 'Montserrat'\cf9 ,\cf5  \cf7 sans-serif\cf9 ;\cf5  \cf9 \}\cf5 \cb1 \
+\cb3         \cb1 \
+\cb3         \cf8 /* Fond Chais / Barriques */\cf5 \cb1 \
+\cb3         \cf2 .hero-bg\cf5  \cf9 \{\cf5 \cb1 \
+\cb3             \cf4 background-image:\cf5  \cf7 linear-gradient(rgba(\cf11 255\cf9 ,\cf5  \cf11 255\cf9 ,\cf5  \cf11 255\cf9 ,\cf5  \cf11 0.9\cf7 )\cf9 ,\cf5  \cf7 rgba(\cf11 224\cf9 ,\cf5  \cf11 242\cf9 ,\cf5  \cf11 254\cf9 ,\cf5  \cf11 0.95\cf7 ))\cf9 ,\cf5  \cf7 url\cf9 (\cf10 'https://images.unsplash.com/photo-1516594915697-87eb3b1c14ea?q=80&w=2670&auto=format&fit=crop'\cf9 );\cf5 \cb1 \
+\cb3             \cf4 background-size:\cf5  \cf7 cover\cf9 ;\cf5 \cb1 \
+\cb3             \cf4 background-position:\cf5  \cf7 center\cf9 ;\cf5 \cb1 \
+\cb3             \cf4 background-attachment:\cf5  \cf7 fixed\cf9 ;\cf5 \cb1 \
+\cb3         \cf9 \}\cf5 \cb1 \
+\cb3         \cb1 \
+\cb3         \cf8 /* Animation pour le chargement IA */\cf5 \cb1 \
+\cb3         \cf2 .shimmer\cf5  \cf9 \{\cf5 \cb1 \
+\cb3             \cf4 background:\cf5  \cf7 linear-gradient(to\cf5  \cf7 right\cf9 ,\cf5  #f6f7f8 \cf11 0%\cf9 ,\cf5  #edeef1 \cf11 20%\cf9 ,\cf5  #f6f7f8 \cf11 40%\cf9 ,\cf5  #f6f7f8 \cf11 100%\cf7 )\cf9 ;\cf5 \cb1 \
+\cb3             \cf4 background-size:\cf5  \cf11 200%\cf5  \cf11 100%\cf9 ;\cf5 \cb1 \
+\cb3             \cf4 animation:\cf5  \cf7 shimmer\cf5  \cf11 1.5s\cf5  \cf7 infinite\cf5  \cf7 linear\cf9 ;\cf5 \cb1 \
+\cb3         \cf9 \}\cf5 \cb1 \
+\cb3         \cf12 @keyframes\cf5  \cf7 shimmer\cf5  \cf9 \{\cf5 \cb1 \
+\cb3             \cf11 0%\cf5  \cf9 \{\cf5  \cf4 background-position:\cf5  \cf11 -200%\cf5  \cf11 0\cf9 ;\cf5  \cf9 \}\cf5 \cb1 \
+\cb3             \cf11 100%\cf5  \cf9 \{\cf5  \cf4 background-position:\cf5  \cf11 200%\cf5  \cf11 0\cf9 ;\cf5  \cf9 \}\cf5 \cb1 \
+\cb3         \cf9 \}\cf5 \cb1 \
+\
+\cb3         \cf8 /* --- STYLES D'IMPRESSION / PDF --- */\cf5 \cb1 \
+\cb3         @\cf2 media\cf5  \cf2 print\cf5  \cf9 \{\cf5 \cb1 \
+\cb3             .no-print \{ \cf4 display:\cf5  \cf7 none\cf5  \cf12 !important\cf9 ;\cf5  \cf9 \}\cf5 \cb1 \
+\cb3             \cf2 body\cf5  \cf9 \{\cf5  \cf4 background:\cf5  \cf7 white\cf5  \cf12 !important\cf9 ;\cf5  \cf4 color:\cf5  #1e293b \cf12 !important\cf9 ;\cf5  \cf9 \}\cf5 \cb1 \
+\cb3             \cf2 .hero-bg\cf5  \cf9 \{\cf5  \cf4 background:\cf5  \cf7 none\cf5  \cf12 !important\cf9 ;\cf5  \cf9 \}\cf5 \cb1 \
+\cb3             \cf2 .shadow-xl\cf9 ,\cf5  \cf2 .shadow-2xl\cf9 ,\cf5  \cf2 .shadow-lg\cf9 ,\cf5  \cf2 .shadow-md\cf5  \cf9 \{\cf5  \cf4 box-shadow:\cf5  \cf7 none\cf5  \cf12 !important\cf9 ;\cf5  \cf9 \}\cf5 \cb1 \
+\cb3             \cf2 .text-white\cf5  \cf9 \{\cf5  \cf4 color:\cf5  #000 \cf12 !important\cf9 ;\cf5  \cf9 \}\cf5 \cb1 \
+\cb3             \cf2 .rounded-2xl\cf9 ,\cf5  \cf2 .rounded-xl\cf5  \cf9 \{\cf5  \cf4 border:\cf5  \cf11 1px\cf5  \cf7 solid\cf5  #ccc\cf9 ;\cf5  \cf9 \}\cf5 \cb1 \
+\cb3             \cf12 @page\cf5  \cf9 \{\cf5  \cf4 margin:\cf5  \cf11 1cm\cf9 ;\cf5  \cf4 size:\cf5  \cf7 auto\cf9 ;\cf5  \cf9 \}\cf5 \cb1 \
+\cb3         \}\cb1 \
+\cb3     \cf6 </\cf2 style\cf6 >\cf5 \cb1 \
+\cf6 \cb3 </\cf2 head\cf6 >\cf5 \cb1 \
+\cf6 \cb3 <\cf2 body\cf5  \cf4 class\cf6 =\cf7 "bg-white text-slate-700 selection:bg-acqua-main selection:text-white"\cf6 >\cf5 \cb1 \
+\
+\cb3     \cf8 <!-- 1. HERO SECTION & FORMULAIRE -->\cf5 \cb1 \
+\cb3     \cf6 <\cf2 header\cf5  \cf4 class\cf6 =\cf7 "hero-bg min-h-screen flex flex-col items-center justify-center py-6 px-4 sm:px-6 lg:px-8 relative overflow-hidden"\cf6 >\cf5 \cb1 \
+\cb3         \cb1 \
+\cb3         \cf8 <!-- Logo ACQUA\'e9cologie en haut -->\cf5 \cb1 \
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "absolute top-6 left-6 z-20 w-60"\cf6 >\cf5 \cb1 \
+\cb3             \cf6 <\cf2 img\cf5  \cf4 src\cf6 =\cf7 "ACQUA.ecologie-Horizontal-Transparent (2).png"\cf5  \cb1 \
+\cb3                  \cf4 onerror\cf6 =\cf7 "this.src='https://placehold.co/600x150/transparent/0369a1?text=ACQUA%C3%A9cologie&font=montserrat'"\cf5  \cb1 \
+\cb3                  \cf4 alt\cf6 =\cf7 "Logo ACQUA\'e9cologie"\cf5  \cf4 class\cf6 =\cf7 "w-full h-auto"\cf6 >\cf5 \cb1 \
+\cb3         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "max-w-7xl w-full space-y-12 lg:grid lg:grid-cols-2 lg:gap-16 lg:space-y-0 items-center relative z-10 mt-20 lg:mt-0"\cf6 >\cf5 \cb1 \
+\cb3             \cb1 \
+\cb3             \cf8 <!-- Colonne Gauche -->\cf5 \cb1 \
+\cb3             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "text-center lg:text-left"\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "inline-flex items-center px-4 py-2 mb-6 rounded-full bg-white/80 border border-acqua-main/30 text-acqua-dark text-xs font-bold tracking-wider uppercase shadow-sm backdrop-blur-sm"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 span\cf5  \cf4 class\cf6 =\cf7 "w-2 h-2 rounded-full bg-acqua-main mr-2 animate-pulse"\cf6 ></\cf2 span\cf6 >\cf5 \cb1 \
+\cb3                     Webinar Exclusif Viticulture\cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                 \cb1 \
+\cb3                 \cf6 <\cf2 h1\cf5  \cf4 class\cf6 =\cf7 "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 text-slate-900 leading-tight"\cf6 >\cf5 \cb1 \
+\cb3                     Mettez de l'eau dans votre vin et \cf6 <\cf2 span\cf5  \cf4 class\cf6 =\cf7 "text-acqua-main relative inline-block"\cf6 >\cf5 \cb1 \
+\cb3                         r\'e9utilisez la !\cb1 \
+\cb3                         \cf6 <\cf2 svg\cf5  \cf4 class\cf6 =\cf7 "absolute w-full h-3 -bottom-1 left-0 text-acqua-light"\cf5  \cf4 viewBox\cf6 =\cf7 "0 0 100 10"\cf5  \cf4 preserveAspectRatio\cf6 =\cf7 "none"\cf6 >\cf5 \cb1 \
+\cb3                            \cf6 <\cf2 path\cf5  \cf4 d\cf6 =\cf7 "M0 5 Q 50 10 100 5"\cf5  \cf4 stroke\cf6 =\cf7 "currentColor"\cf5  \cf4 stroke-width\cf6 =\cf7 "8"\cf5  \cf4 fill\cf6 =\cf7 "none"\cf5  \cf6 />\cf5 \cb1 \
+\cb3                         \cf6 </\cf2 svg\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 span\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 h1\cf6 >\cf5 \cb1 \
+\cb3                 \cb1 \
+\cb3                 \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-xl text-slate-600 mb-8 font-medium max-w-lg mx-auto lg:mx-0"\cf6 >\cf5 \cb1 \
+\cb3                     ACQUA\'e9cologie : Les innovations pour l'assainissement et la REUT des eaux us\'e9es viticoles. \cf6 <\cf2 br\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 span\cf5  \cf4 class\cf6 =\cf7 "font-bold text-acqua-main"\cf6 >\cf5 Jusqu'\'e0 89% d'\'e9conomies r\'e9alis\'e9es !\cf6 </\cf2 span\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "flex flex-col sm:flex-row items-center justify-center lg:justify-start space-y-3 sm:space-y-0 sm:space-x-6 text-sm font-semibold text-slate-700"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "flex items-center bg-white/60 px-4 py-2 rounded-lg backdrop-blur-sm border border-white/50 shadow-sm"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "far fa-calendar-alt mr-2 text-acqua-main text-lg"\cf6 ></\cf2 i\cf6 >\cf5  Mardi 24 Octobre\cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "flex items-center bg-white/60 px-4 py-2 rounded-lg backdrop-blur-sm border border-white/50 shadow-sm"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "far fa-clock mr-2 text-acqua-main text-lg"\cf6 ></\cf2 i\cf6 >\cf5  11h00 - 12h00\cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\
+\cb3             \cf8 <!-- Colonne Droite : Formulaire -->\cf5 \cb1 \
+\cb3             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "bg-white rounded-2xl shadow-xl shadow-acqua-main/10 p-8 lg:p-10 border border-slate-100 relative"\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "absolute -top-10 -right-10 w-32 h-32 bg-acqua-light/50 rounded-full blur-3xl -z-10"\cf6 ></\cf2 div\cf6 >\cf5 \cb1 \
+\
+\cb3                 \cf6 <\cf2 h3\cf5  \cf4 class\cf6 =\cf7 "text-2xl font-bold text-slate-900 mb-2 font-heading"\cf6 >\cf5 Inscription Webinar\cf6 </\cf2 h3\cf6 >\cf5 \cb1 \
+\cb3                 \cb1 \
+\cb3                 \cf8 <!-- FEATURE AI 1: Suggestion de question -->\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "mb-4 p-3 bg-indigo-50 rounded-lg border border-indigo-100 text-sm no-print"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-indigo-800 font-semibold mb-2"\cf6 ><\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-magic mr-1"\cf6 ></\cf2 i\cf6 >\cf5  Assistant Webinar\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600 mb-2 text-xs"\cf6 >\cf5 Vous ne savez pas quoi demander ? G\'e9n\'e9rez une question pertinente.\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "flex gap-2"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 input\cf5  \cf4 type\cf6 =\cf7 "text"\cf5  \cf4 id\cf6 =\cf7 "userRole"\cf5  \cf4 placeholder\cf6 =\cf7 "Ex: \'8cnologue, G\'e9rant..."\cf5  \cf4 class\cf6 =\cf7 "flex-1 px-2 py-1 text-xs border rounded focus:ring-1 focus:ring-indigo-500 outline-none"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 button\cf5  \cf4 onclick\cf6 =\cf7 "generateQuestion()"\cf5  \cf4 class\cf6 =\cf7 "bg-indigo-600 text-white px-3 py-1 rounded text-xs font-bold hover:bg-indigo-700 transition"\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 span\cf5  \cf4 id\cf6 =\cf7 "btnTextRole"\cf6 >\cf5 G\'e9n\'e9rer\cf6 </\cf2 span\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 </\cf2 button\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 id\cf6 =\cf7 "aiQuestionResult"\cf5  \cf4 class\cf6 =\cf7 "mt-2 hidden text-xs italic text-slate-700 border-l-2 border-indigo-400 pl-2"\cf6 ></\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\
+\cb3                 \cf6 <\cf2 form\cf5  \cf4 class\cf6 =\cf7 "space-y-4"\cf5  \cf4 onsubmit\cf6 =\cf7 "event.preventDefault(); alert('Inscription valid\'e9e !');"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 label\cf5  \cf4 for\cf6 =\cf7 "name"\cf5  \cf4 class\cf6 =\cf7 "block text-sm font-medium text-slate-700 mb-1"\cf6 >\cf5 Nom complet\cf6 </\cf2 label\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 input\cf5  \cf4 type\cf6 =\cf7 "text"\cf5  \cf4 id\cf6 =\cf7 "name"\cf5  \cf4 required\cf5  \cf4 class\cf6 =\cf7 "block w-full px-4 py-3 rounded-lg bg-slate-50 border-slate-200 text-slate-900 focus:ring-2 focus:ring-acqua-main focus:border-acqua-main transition"\cf5  \cf4 placeholder\cf6 =\cf7 "Jean Dupont"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 label\cf5  \cf4 for\cf6 =\cf7 "email"\cf5  \cf4 class\cf6 =\cf7 "block text-sm font-medium text-slate-700 mb-1"\cf6 >\cf5 Email professionnel\cf6 </\cf2 label\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 input\cf5  \cf4 type\cf6 =\cf7 "email"\cf5  \cf4 id\cf6 =\cf7 "email"\cf5  \cf4 required\cf5  \cf4 class\cf6 =\cf7 "block w-full px-4 py-3 rounded-lg bg-slate-50 border-slate-200 text-slate-900 focus:ring-2 focus:ring-acqua-main focus:border-acqua-main transition"\cf5  \cf4 placeholder\cf6 =\cf7 "jean@vignoble.com"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 label\cf5  \cf4 for\cf6 =\cf7 "company"\cf5  \cf4 class\cf6 =\cf7 "block text-sm font-medium text-slate-700 mb-1"\cf6 >\cf5 Entreprise / Domaine\cf6 </\cf2 label\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 input\cf5  \cf4 type\cf6 =\cf7 "text"\cf5  \cf4 id\cf6 =\cf7 "company"\cf5  \cf4 required\cf5  \cf4 class\cf6 =\cf7 "block w-full px-4 py-3 rounded-lg bg-slate-50 border-slate-200 text-slate-900 focus:ring-2 focus:ring-acqua-main focus:border-acqua-main transition"\cf5  \cf4 placeholder\cf6 =\cf7 "Ch\'e2teau Margaux"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cb1 \
+\cb3                     \cf6 <\cf2 button\cf5  \cf4 type\cf6 =\cf7 "submit"\cf5  \cf4 class\cf6 =\cf7 "w-full flex justify-center py-4 px-4 border border-transparent rounded-lg shadow-lg shadow-acqua-main/30 text-lg font-bold text-white bg-gradient-to-r from-acqua-main to-acqua-accent hover:to-acqua-dark focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-acqua-main transition transform hover:-translate-y-0.5 no-print"\cf6 >\cf5 \cb1 \
+\cb3                         Je participe !\cb1 \
+\cb3                     \cf6 </\cf2 button\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 form\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3     \cf6 </\cf2 header\cf6 >\cf5 \cb1 \
+\
+\cb3     \cf8 <!-- 2. PREUVE SOCIALE & CERTIFICATIONS -->\cf5 \cb1 \
+\cb3     \cf6 <\cf2 section\cf5  \cf4 class\cf6 =\cf7 "py-12 bg-white border-b border-slate-100"\cf6 >\cf5 \cb1 \
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center"\cf6 >\cf5 \cb1 \
+\cb3             \cb1 \
+\cb3             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "mb-12"\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-sm font-bold text-slate-400 uppercase tracking-widest mb-8"\cf6 >\cf5 Ils nous font d\'e9j\'e0 confiance\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "flex flex-wrap justify-center items-center gap-12 md:gap-24"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "h-20 w-48 flex items-center justify-center transition hover:scale-105"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 img\cf5  \cf4 src\cf6 =\cf7 "Logo BLB Vignobles.png"\cf5  \cb1 \
+\cb3                              \cf4 onerror\cf6 =\cf7 "this.src='https://ui-avatars.com/api/?name=BLB+Vignobles&background=fff&color=881337&font-size=0.3&size=200&bold=true'"\cf5 \cb1 \
+\cb3                              \cf4 alt\cf6 =\cf7 "Logo BLB Vignobles"\cf5  \cf4 class\cf6 =\cf7 "max-h-full max-w-full object-contain"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "h-20 w-48 flex items-center justify-center transition hover:scale-105"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 img\cf5  \cf4 src\cf6 =\cf7 "cie mont blanc.jpg"\cf5  \cb1 \
+\cb3                              \cf4 onerror\cf6 =\cf7 "this.src='https://ui-avatars.com/api/?name=Mont+Blanc&background=fff&color=083344&font-size=0.33&size=200&bold=true'"\cf5 \cb1 \
+\cb3                              \cf4 alt\cf6 =\cf7 "Logo Compagnie du Mont-Blanc"\cf5  \cf4 class\cf6 =\cf7 "max-h-full max-w-full object-contain"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "h-20 w-32 flex items-center justify-center transition hover:scale-105"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 img\cf5  \cf4 src\cf6 =\cf7 "https://upload.wikimedia.org/wikipedia/fr/thumb/6/68/Logo_JO_d%27%C3%A9t%C3%A9_-_Paris_2024.svg/1200px-Logo_JO_d%27%C3%A9t%C3%A9_-_Paris_2024.svg.png"\cf5  \cf4 alt\cf6 =\cf7 "Logo Paris 2024"\cf5  \cf4 class\cf6 =\cf7 "max-h-full object-contain"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\
+\cb3             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "border-t border-slate-100 pt-10"\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-xs font-bold text-acqua-main/80 uppercase tracking-widest mb-6"\cf6 >\cf5 Nos Certifications & Normes\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "flex flex-wrap justify-center items-center gap-10 opacity-70 grayscale hover:grayscale-0 transition-all duration-300"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "h-14 flex items-center"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 img\cf5  \cf4 src\cf6 =\cf7 "Logo marking CE.jpg"\cf5  \cb1 \
+\cb3                              \cf4 onerror\cf6 =\cf7 "this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/CE_logo.svg/1200px-CE_logo.svg.png'"\cf5 \cb1 \
+\cb3                              \cf4 alt\cf6 =\cf7 "Certification CE"\cf5  \cf4 class\cf6 =\cf7 "h-full object-contain"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "h-16 flex items-center"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 img\cf5  \cf4 src\cf6 =\cf7 "LOGO NSF.png"\cf5  \cb1 \
+\cb3                              \cf4 onerror\cf6 =\cf7 "this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/NSF_International_logo.svg/1200px-NSF_International_logo.svg.png'"\cf5 \cb1 \
+\cb3                              \cf4 alt\cf6 =\cf7 "Certification NSF"\cf5  \cf4 class\cf6 =\cf7 "h-full object-contain"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\
+\cb3         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3     \cf6 </\cf2 section\cf6 >\cf5 \cb1 \
+\
+\cb3     \cf8 <!-- NOUVEAU : STATISTIQUES CL\'c9S -->\cf5 \cb1 \
+\cb3     \cf6 <\cf2 section\cf5  \cf4 class\cf6 =\cf7 "py-16 bg-slate-50 border-b border-slate-200"\cf6 >\cf5 \cb1 \
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "max-w-7xl mx-auto px-4 text-center"\cf6 >\cf5 \cb1 \
+\cb3             \cf6 <\cf2 h2\cf5  \cf4 class\cf6 =\cf7 "text-3xl font-bold text-slate-900 mb-2"\cf6 >\cf5 Les chiffres qui comptent\cf6 </\cf2 h2\cf6 >\cf5 \cb1 \
+\cb3             \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-500 mb-12"\cf6 >\cf5 Base estim\'e9e : Cave coop\'e9rative de 50 000 hl/an\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3             \cb1 \
+\cb3             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "grid grid-cols-1 md:grid-cols-3 gap-8"\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "bg-white p-8 rounded-2xl shadow-sm border border-slate-100"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "text-acqua-accent text-4xl mb-4"\cf6 ><\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-wine-bottle"\cf6 ></\cf2 i\cf6 ></\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "text-4xl font-extrabold text-acqua-dark mb-2"\cf6 >\cf5 1 pour 1\cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600 font-bold"\cf6 >\cf5 Le Ratio Critique\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-sm text-slate-400 mt-2"\cf6 >\cf5 1L de vin produit = 1L d'eau potable consomm\'e9e\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "bg-white p-8 rounded-2xl shadow-sm border border-slate-100"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "text-acqua-main text-4xl mb-4"\cf6 ><\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-water"\cf6 ></\cf2 i\cf6 ></\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "text-4xl font-extrabold text-acqua-dark mb-2"\cf6 >\cf5 5 000 m\'b3\cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600 font-bold"\cf6 >\cf5 Volume Annuel\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-sm text-slate-400 mt-2"\cf6 >\cf5 Engloutis par le nettoyage et la thermor\'e9gulation\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "bg-white p-8 rounded-2xl shadow-sm border border-slate-100"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "text-acqua-danger text-4xl mb-4"\cf6 ><\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-euro-sign"\cf6 ></\cf2 i\cf6 ></\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "text-4xl font-extrabold text-acqua-dark mb-2"\cf6 >\cf5 27 300 \'80\cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600 font-bold"\cf6 >\cf5 Co\'fbt Direct Estim\'e9\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-sm text-slate-400 mt-2"\cf6 >\cf5 Abonnement + Consommation + Taxes\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3     \cf6 </\cf2 section\cf6 >\cf5 \cb1 \
+\
+\cb3     \cf8 <!-- NOUVEAU : EFFET ICEBERG -->\cf5 \cb1 \
+\cb3     \cf6 <\cf2 section\cf5  \cf4 class\cf6 =\cf7 "py-24 bg-white relative overflow-hidden"\cf6 >\cf5 \cb1 \
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "absolute top-0 right-0 w-1/3 h-full bg-acqua-light/20 -skew-x-12 transform origin-top-right"\cf6 ></\cf2 div\cf6 >\cf5 \cb1 \
+\cb3         \cb1 \
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10"\cf6 >\cf5 \cb1 \
+\cb3             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "lg:grid lg:grid-cols-2 lg:gap-20 items-center"\cf6 >\cf5 \cb1 \
+\cb3                 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "mb-12 lg:mb-0"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "inline-block px-4 py-1 mb-6 rounded-full bg-red-100 text-red-600 text-sm font-bold tracking-wide uppercase border border-red-200"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-eye-slash mr-2"\cf6 ></\cf2 i\cf6 >\cf5  Co\'fbts Cach\'e9s\cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 h2\cf5  \cf4 class\cf6 =\cf7 "text-3xl md:text-5xl font-extrabold text-slate-900 mb-8 leading-tight"\cf6 >\cf5 \cb1 \
+\cb3                         L'Effet Iceberg :\cf6 <\cf2 br\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 span\cf5  \cf4 class\cf6 =\cf7 "text-acqua-dark"\cf6 >\cf5 Ce que vous ne voyez pas sur la facture.\cf6 </\cf2 span\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 h2\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-xl text-slate-600 leading-relaxed font-light mb-8"\cf6 >\cf5 \cb1 \
+\cb3                         La facture d'eau ne repr\'e9sente que la partie \'e9merg\'e9e. Pour \cf6 <\cf2 strong\cf6 >\cf5 1 \'80 d'eau achet\'e9\cf6 </\cf2 strong\cf6 >\cf5 , le co\'fbt r\'e9el d'exploitation est estim\'e9 \'e0 \cf6 <\cf2 strong\cf6 >\cf5 3 \'80\cf6 </\cf2 strong\cf6 >\cf5 .\cb1 \
+\cb3                     \cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                     \cb1 \
+\cb3                     \cf6 <\cf2 ul\cf5  \cf4 class\cf6 =\cf7 "space-y-6"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 li\cf5  \cf4 class\cf6 =\cf7 "flex items-start"\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "flex-shrink-0 w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center text-orange-600 text-xl font-bold"\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-bolt"\cf6 ></\cf2 i\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "ml-4"\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 h4\cf5  \cf4 class\cf6 =\cf7 "text-lg font-bold text-slate-900"\cf6 >\cf5 L'\'c9nergie\cf6 </\cf2 h4\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600"\cf6 >\cf5 Le co\'fbt du chauffage pour les nettoyages haute temp\'e9rature.\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 </\cf2 li\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 li\cf5  \cf4 class\cf6 =\cf7 "flex items-start"\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "flex-shrink-0 w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 text-xl font-bold"\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-flask"\cf6 ></\cf2 i\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "ml-4"\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 h4\cf5  \cf4 class\cf6 =\cf7 "text-lg font-bold text-slate-900"\cf6 >\cf5 La Chimie\cf6 </\cf2 h4\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600"\cf6 >\cf5 Les d\'e9tergents et intrants n\'e9cessaires \'e0 chaque cycle de lavage.\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 </\cf2 li\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 li\cf5  \cf4 class\cf6 =\cf7 "flex items-start"\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "flex-shrink-0 w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-xl font-bold"\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-clock"\cf6 ></\cf2 i\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "ml-4"\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 h4\cf5  \cf4 class\cf6 =\cf7 "text-lg font-bold text-slate-900"\cf6 >\cf5 Le Temps Homme\cf6 </\cf2 h4\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600"\cf6 >\cf5 Des centaines d'heures pass\'e9es au nettoyage, particuli\'e8rement durant les vendanges.\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 </\cf2 li\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 ul\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "relative h-full flex items-center justify-center"\cf6 >\cf5 \cb1 \
+\cb3                     \cf8 <!-- Repr\'e9sentation graphique Iceberg simplifi\'e9e -->\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "bg-gradient-to-b from-acqua-light to-acqua-dark rounded-3xl p-8 shadow-2xl text-white max-w-sm w-full transform rotate-3 hover:rotate-0 transition duration-500"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "border-b border-white/30 pb-6 mb-6 text-center"\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-sm uppercase tracking-widest opacity-80"\cf6 >\cf5 Facture Visible\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-4xl font-extrabold mt-2"\cf6 >\cf5 27 300 \'80\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "text-center"\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-sm uppercase tracking-widest opacity-80 mb-4"\cf6 >\cf5 Co\'fbt R\'e9el (Iceberg)\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-5xl font-extrabold mb-2 text-yellow-300"\cf6 >\cf5 ~ 81 900 \'80\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-xs opacity-70 italic"\cf6 >\cf5 Est. 3x le co\'fbt de l'eau\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3     \cf6 </\cf2 section\cf6 >\cf5 \cb1 \
+\
+\cb3     \cf8 <!-- 4. SOLUTIONS ET B\'c9N\'c9FICES (Mise \'e0 jour texte) -->\cf5 \cb1 \
+\cb3     \cf6 <\cf2 section\cf5  \cf4 class\cf6 =\cf7 "py-24 bg-slate-50"\cf6 >\cf5 \cb1 \
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"\cf6 >\cf5 \cb1 \
+\cb3             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "text-center mb-16"\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 h2\cf5  \cf4 class\cf6 =\cf7 "text-3xl font-bold text-slate-900 mb-4"\cf6 >\cf5 Transformez vos charges en investissements\cf6 </\cf2 h2\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600"\cf6 >\cf5 La transition vers une gestion intelligente de l'eau permet des r\'e9sultats imm\'e9diats.\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\
+\cb3             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "grid grid-cols-1 md:grid-cols-3 gap-8"\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "group bg-white p-8 rounded-2xl border border-slate-100 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "w-16 h-16 bg-acqua-light rounded-2xl flex items-center justify-center text-acqua-main text-3xl mb-6 group-hover:scale-110 transition-transform"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-arrow-trend-down"\cf6 ></\cf2 i\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 h3\cf5  \cf4 class\cf6 =\cf7 "text-xl font-bold text-slate-900 mb-4"\cf6 >\cf5 -40% Consommation\cf6 </\cf2 h3\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600 leading-relaxed"\cf6 >\cf5 \cb1 \
+\cb3                         Gr\'e2ce \'e0 l'optimisation des process (NEP/CIP et Haute Pression).\cb1 \
+\cb3                     \cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "group bg-gradient-to-b from-acqua-main to-acqua-dark p-8 rounded-2xl shadow-xl text-white transform md:scale-105 z-10"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center text-white text-3xl mb-6 backdrop-blur-sm"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-file-invoice-dollar"\cf6 ></\cf2 i\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 h3\cf5  \cf4 class\cf6 =\cf7 "text-xl font-bold mb-4"\cf6 >\cf5 Taxes All\'e9g\'e9es\cf6 </\cf2 h3\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-white/90 leading-relaxed"\cf6 >\cf5 \cb1 \
+\cb3                         Moins de rejets polluants = une redevance "Agence de l'Eau" all\'e9g\'e9e.\cb1 \
+\cb3                     \cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "group bg-white p-8 rounded-2xl border border-slate-100 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "w-16 h-16 bg-acqua-light rounded-2xl flex items-center justify-center text-acqua-main text-3xl mb-6 group-hover:scale-110 transition-transform"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-leaf"\cf6 ></\cf2 i\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 h3\cf5  \cf4 class\cf6 =\cf7 "text-xl font-bold text-slate-900 mb-4"\cf6 >\cf5 Image de Marque\cf6 </\cf2 h3\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600 leading-relaxed"\cf6 >\cf5 \cb1 \
+\cb3                         Valorisez votre engagement RSE aupr\'e8s de vos clients et partenaires.\cb1 \
+\cb3                     \cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3     \cf6 </\cf2 section\cf6 >\cf5 \cb1 \
+\
+\cb3     \cf8 <!-- 5. FONCTIONNALIT\'c9S (Layout Cadres) -->\cf5 \cb1 \
+\cb3     \cf6 <\cf2 section\cf5  \cf4 class\cf6 =\cf7 "py-24 bg-white"\cf6 >\cf5 \cb1 \
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "max-w-5xl mx-auto px-4 sm:px-6 lg:px-8"\cf6 >\cf5 \cb1 \
+\cb3             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "text-center mb-16"\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 h2\cf5  \cf4 class\cf6 =\cf7 "text-3xl font-bold text-slate-900 mb-6 font-heading"\cf6 >\cf5 L'excellence de vos vins passe par l'excellence de votre eau\cf6 </\cf2 h2\cf6 >\cf5 \cb1 \
+\cb3                 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "grid grid-cols-1 md:grid-cols-3 gap-8 text-left"\cf6 >\cf5 \cb1 \
+\cb3                     \cb1 \
+\cb3                     \cf8 <!-- Box 1 -->\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "bg-slate-50 p-6 rounded-xl border-l-4 border-acqua-main shadow-sm hover:shadow-md transition"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 h4\cf5  \cf4 class\cf6 =\cf7 "text-lg font-bold text-slate-800 mb-2 flex items-center"\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-check-circle text-acqua-main mr-3"\cf6 ></\cf2 i\cf6 >\cf5  Installations sur site\cb1 \
+\cb3                         \cf6 </\cf2 h4\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600 text-sm"\cf6 >\cf5 Int\'e9gration paysag\'e8re parfaite dans votre domaine viticole.\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\
+\cb3                     \cf8 <!-- Box 2 -->\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "bg-slate-50 p-6 rounded-xl border-l-4 border-slate-400 shadow-sm hover:shadow-md transition"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 h4\cf5  \cf4 class\cf6 =\cf7 "text-lg font-bold text-slate-800 mb-2 flex items-center"\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-wine-bottle text-acqua-dark mr-3"\cf6 ></\cf2 i\cf6 >\cf5  Eaux vinicoles & domestiques\cb1 \
+\cb3                         \cf6 </\cf2 h4\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600 text-sm"\cf6 >\cf5 Traitement global des effluents de cave et d'habitation.\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cb1 \
+\cb3                     \cf8 <!-- Box 3 -->\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "bg-slate-50 p-6 rounded-xl border-l-4 border-green-500 shadow-sm hover:shadow-md transition"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 h4\cf5  \cf4 class\cf6 =\cf7 "text-lg font-bold text-slate-800 mb-2 flex items-center"\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-seedling text-green-600 mr-3"\cf6 ></\cf2 i\cf6 >\cf5  R\'e9utilisation intelligente\cb1 \
+\cb3                         \cf6 </\cf2 h4\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-slate-600 text-sm"\cf6 >\cf5 Irrigation des espaces verts, lavage des machines ou refroidissement.\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3     \cf6 </\cf2 section\cf6 >\cf5 \cb1 \
+\
+\cb3     \cf8 <!-- FEATURE AI 2: SIMULATEUR D'\'c9CONOMIES -->\cf5 \cb1 \
+\cb3     \cf6 <\cf2 section\cf5  \cf4 class\cf6 =\cf7 "py-20 bg-gradient-to-r from-acqua-light to-white relative overflow-hidden"\cf6 >\cf5 \cb1 \
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "absolute top-0 right-0 w-64 h-64 bg-white/40 rounded-full blur-3xl -mr-20 -mt-20"\cf6 ></\cf2 div\cf6 >\cf5 \cb1 \
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10"\cf6 >\cf5 \cb1 \
+\cb3             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "bg-white rounded-3xl shadow-2xl overflow-hidden border border-acqua-main/20"\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "md:grid md:grid-cols-2"\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "p-10 bg-acqua-dark text-white flex flex-col justify-center relative overflow-hidden"\cf6 >\cf5 \cb1 \
+\cb3                         \cf8 <!-- D\'e9co de fond -->\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-robot absolute -bottom-10 -left-10 text-9xl text-white/10"\cf6 ></\cf2 i\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "relative z-10"\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "inline-flex items-center px-3 py-1 mb-4 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 text-white text-xs font-bold uppercase"\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-sparkles mr-2 text-yellow-300"\cf6 ></\cf2 i\cf6 >\cf5  Propuls\'e9 par Gemini\cb1 \
+\cb3                             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 h3\cf5  \cf4 class\cf6 =\cf7 "text-3xl font-bold mb-4"\cf6 >\cf5 Simulateur Intelligent\cf6 </\cf2 h3\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-acqua-light mb-6"\cf6 >\cf5 Estimez votre potentiel d'\'e9conomie instantan\'e9ment gr\'e2ce \'e0 notre IA.\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 ul\cf5  \cf4 class\cf6 =\cf7 "space-y-3 text-sm"\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 li\cf5  \cf4 class\cf6 =\cf7 "flex items-center"\cf6 ><\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-check text-teal-300 mr-2"\cf6 ></\cf2 i\cf6 >\cf5  Analyse personnalis\'e9e\cf6 </\cf2 li\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 li\cf5  \cf4 class\cf6 =\cf7 "flex items-center"\cf6 ><\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-check text-teal-300 mr-2"\cf6 ></\cf2 i\cf6 >\cf5  Estimation financi\'e8re\cf6 </\cf2 li\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 li\cf5  \cf4 class\cf6 =\cf7 "flex items-center"\cf6 ><\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-check text-teal-300 mr-2"\cf6 ></\cf2 i\cf6 >\cf5  Impact \'e9cologique\cf6 </\cf2 li\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 </\cf2 ul\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cb1 \
+\cb3                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "p-10"\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 form\cf5  \cf4 id\cf6 =\cf7 "savingsForm"\cf5  \cf4 class\cf6 =\cf7 "space-y-6"\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 label\cf5  \cf4 for\cf6 =\cf7 "waterVolume"\cf5  \cf4 class\cf6 =\cf7 "block text-sm font-bold text-slate-700 mb-2"\cf6 >\cf5 Consommation annuelle d'eau (m\'b3)\cf6 </\cf2 label\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "relative"\cf6 >\cf5 \cb1 \
+\cb3                                     \cf6 <\cf2 input\cf5  \cf4 type\cf6 =\cf7 "number"\cf5  \cf4 id\cf6 =\cf7 "waterVolume"\cf5  \cf4 required\cf5  \cf4 class\cf6 =\cf7 "block w-full pl-4 pr-12 py-3 rounded-lg border-2 border-slate-200 focus:border-acqua-main focus:ring-0 transition font-bold text-slate-900"\cf5  \cf4 placeholder\cf6 =\cf7 "Ex: 5000"\cf6 >\cf5 \cb1 \
+\cb3                                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none text-slate-400 font-bold"\cf6 >\cf5 m\'b3\cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                             \cb1 \
+\cb3                             \cf6 <\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 label\cf5  \cf4 for\cf6 =\cf7 "waterPrice"\cf5  \cf4 class\cf6 =\cf7 "block text-sm font-bold text-slate-700 mb-2"\cf6 >\cf5 Prix du m\'b3 (optionnel)\cf6 </\cf2 label\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "relative"\cf6 >\cf5 \cb1 \
+\cb3                                     \cf6 <\cf2 input\cf5  \cf4 type\cf6 =\cf7 "number"\cf5  \cf4 id\cf6 =\cf7 "waterPrice"\cf5  \cf4 step\cf6 =\cf7 "0.01"\cf5  \cf4 value\cf6 =\cf7 "4.5"\cf5  \cf4 class\cf6 =\cf7 "block w-full pl-4 pr-12 py-3 rounded-lg border-2 border-slate-200 focus:border-acqua-main focus:ring-0 transition font-bold text-slate-900"\cf5  \cf4 placeholder\cf6 =\cf7 "Ex: 4.5"\cf6 >\cf5 \cb1 \
+\cb3                                     \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none text-slate-400 font-bold"\cf6 >\cf5 \'80\cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-xs text-slate-400 mt-1"\cf6 >\cf5 Moyenne France : ~4.5\'80\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\
+\cb3                             \cf6 <\cf2 button\cf5  \cf4 type\cf6 =\cf7 "button"\cf5  \cf4 onclick\cf6 =\cf7 "calculateSavings()"\cf5  \cf4 class\cf6 =\cf7 "w-full py-4 bg-gradient-to-r from-teal-500 to-acqua-main hover:from-teal-600 hover:to-acqua-dark text-white rounded-lg font-bold shadow-lg transform transition hover:-translate-y-1 flex items-center justify-center no-print"\cf6 >\cf5 \cb1 \
+\cb3                                 \cf6 <\cf2 span\cf5  \cf4 id\cf6 =\cf7 "btnTextSim"\cf6 >\cf5 D\'e9couvrir mes \'e9conomies\cf6 </\cf2 span\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 </\cf2 button\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 p\cf5  \cf4 class\cf6 =\cf7 "text-xs text-slate-500 mt-3 italic text-center"\cf6 >\cf5 NB : \'e9conomies calcul\'e9es dans le cadre d'un syst\'e8me de traitement et de r\'e9utilisation des eaux us\'e9es de tout ordre sur votre site\cf6 </\cf2 p\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 </\cf2 form\cf6 >\cf5 \cb1 \
+\
+\cb3                         \cf8 <!-- R\'e9sultat -->\cf5 \cb1 \
+\cb3                         \cf6 <\cf2 div\cf5  \cf4 id\cf6 =\cf7 "simResult"\cf5  \cf4 class\cf6 =\cf7 "mt-6 hidden"\cf6 >\cf5 \cb1 \
+\cb3                             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "p-4 bg-slate-50 rounded-xl border border-acqua-main/20 text-sm text-slate-700 leading-relaxed"\cf5  \cf4 id\cf6 =\cf7 "simContent"\cf6 >\cf5 \cb1 \
+\cb3                                 \cf8 <!-- Le contenu g\'e9n\'e9r\'e9 par Gemini ira ici -->\cf5 \cb1 \
+\cb3                             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                     \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3     \cf6 </\cf2 section\cf6 >\cf5 \cb1 \
+\
+\cb3     \cf8 <!-- 6. FINAL CTA -->\cf5 \cb1 \
+\cb3     \cf6 <\cf2 section\cf5  \cf4 class\cf6 =\cf7 "py-24 relative overflow-hidden bg-slate-900"\cf6 >\cf5 \cb1 \
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "absolute inset-0 z-0"\cf6 >\cf5 \cb1 \
+\cb3              \cf6 <\cf2 img\cf5  \cf4 src\cf6 =\cf7 "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?q=80&w=2670&auto=format&fit=crop"\cf5  \cf4 class\cf6 =\cf7 "w-full h-full object-cover opacity-20"\cf5  \cf4 alt\cf6 =\cf7 "Vignes nuit"\cf6 >\cf5 \cb1 \
+\cb3         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3         \cb1 \
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "max-w-3xl mx-auto px-4 text-center relative z-10"\cf6 >\cf5 \cb1 \
+\cb3             \cf6 <\cf2 h2\cf5  \cf4 class\cf6 =\cf7 "text-3xl md:text-5xl font-bold text-white mb-10 leading-tight"\cf6 >\cf5 \cb1 \
+\cb3                 L'innovation coule de \cf6 <\cf2 span\cf5  \cf4 class\cf6 =\cf7 "whitespace-nowrap"\cf6 >\cf5 source !\cf6 </\cf2 span\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 h2\cf6 >\cf5 \cb1 \
+\cb3             \cb1 \
+\cb3             \cf6 <\cf2 button\cf5  \cf4 onclick\cf6 =\cf7 "document.querySelector('header form input').focus()"\cf5  \cf4 class\cf6 =\cf7 "group relative inline-flex items-center justify-center px-10 py-5 bg-acqua-main text-white text-lg font-bold rounded-full overflow-hidden shadow-2xl transition-all hover:bg-acqua-dark hover:scale-105 focus:outline-none focus:ring-4 focus:ring-acqua-main/50 no-print"\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 span\cf5  \cf4 class\cf6 =\cf7 "relative z-10"\cf6 >\cf5 Je participe !\cf6 </\cf2 span\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "absolute inset-0 h-full w-full scale-0 rounded-full transition-all duration-300 group-hover:scale-100 group-hover:bg-acqua-dark/20"\cf6 ></\cf2 div\cf6 >\cf5 \cb1 \
+\cb3                 \cf6 <\cf2 i\cf5  \cf4 class\cf6 =\cf7 "fas fa-chevron-right ml-3 text-sm group-hover:translate-x-1 transition-transform"\cf6 ></\cf2 i\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 button\cf6 >\cf5 \cb1 \
+\cb3         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3     \cf6 </\cf2 section\cf6 >\cf5 \cb1 \
+\
+\cb3     \cf6 <\cf2 footer\cf5  \cf4 class\cf6 =\cf7 "bg-slate-950 text-slate-500 py-12 border-t border-slate-900"\cf6 >\cf5 \cb1 \
+\cb3         \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6"\cf6 >\cf5 \cb1 \
+\cb3             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "w-48 opacity-80 hover:opacity-100 transition"\cf6 >\cf5 \cb1 \
+\cb3                  \cf6 <\cf2 img\cf5  \cf4 src\cf6 =\cf7 "ACQUA.ecologie-Horizontal-Transparent (2).png"\cf5  \cb1 \
+\cb3                       \cf4 onerror\cf6 =\cf7 "this.src='https://placehold.co/600x150/transparent/ffffff?text=ACQUA%C3%A9cologie&font=montserrat'"\cf5  \cb1 \
+\cb3                       \cf4 alt\cf6 =\cf7 "Logo ACQUA\'e9cologie"\cf5  \cf4 class\cf6 =\cf7 "w-full h-auto"\cf6 >\cf5 \cb1 \
+\cb3             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3             \cb1 \
+\cb3             \cf6 <\cf2 div\cf5  \cf4 class\cf6 =\cf7 "text-sm"\cf6 >\cf5 \cb1 \
+\cb3                 &copy; 2024 ACQUA\'e9cologie. Tous droits r\'e9serv\'e9s.\cb1 \
+\cb3             \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3         \cf6 </\cf2 div\cf6 >\cf5 \cb1 \
+\cb3     \cf6 </\cf2 footer\cf6 >\cf5 \cb1 \
+\
+\cb3     \cf8 <!-- LOGIQUE GEMINI API -->\cf5 \cb1 \
+\cb3     \cf6 <\cf2 script\cf6 >\cf5 \cb1 \
+\cb3         \cf12 const\cf5  apiKey \cf9 =\cf5  \cf10 "
+\f1 \cf13 \cb14 \outl0\strokewidth0 \strokec13 AIzaSyB0ILPzCu7ZV8AjoiQJBxdng9Md_3fV1lU
+\f0 \cf10 \cb3 \outl0\strokewidth0 "\cf9 ;\cf5  \cf8 // API Key injected by environment\cf5 \cb1 \
+\
+\cb3         \cf8 // Fonction g\'e9n\'e9rique pour appeler Gemini\cf5 \cb1 \
+\cb3         \cf12 async\cf5  \cf12 function\cf5  callGemini\cf9 (\cf5 prompt\cf9 )\cf5  \cf9 \{\cf5 \cb1 \
+\cb3             \cf12 try\cf5  \cf9 \{\cf5 \cb1 \
+\cb3                 \cf12 const\cf5  response \cf9 =\cf5  \cf12 await\cf5  fetch\cf9 (\cf10 `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=\cf9 $\{\cf5 apiKey\cf9 \}\cf10 `\cf9 ,\cf5  \cf9 \{\cf5 \cb1 \
+\cb3                     method\cf9 :\cf5  \cf10 'POST'\cf9 ,\cf5 \cb1 \
+\cb3                     headers\cf9 :\cf5  \cf9 \{\cf5 \cb1 \
+\cb3                         \cf10 'Content-Type'\cf9 :\cf5  \cf10 'application/json'\cf5 \cb1 \
+\cb3                     \cf9 \},\cf5 \cb1 \
+\cb3                     body\cf9 :\cf5  \cf15 \cb3 JSON\cf9 \cb3 .\cf5 stringify\cf9 (\{\cf5 \cb1 \
+\cb3                         contents\cf9 :\cf5  \cf9 [\{\cf5 \cb1 \
+\cb3                             parts\cf9 :\cf5  \cf9 [\{\cf5 \cb1 \
+\cb3                                 text\cf9 :\cf5  prompt\cb1 \
+\cb3                             \cf9 \}]\cf5 \cb1 \
+\cb3                         \cf9 \}]\cf5 \cb1 \
+\cb3                     \cf9 \})\cf5 \cb1 \
+\cb3                 \cf9 \});\cf5 \cb1 \
+\cb3                 \cb1 \
+\cb3                 \cf12 if\cf5  \cf9 (!\cf5 response\cf9 .\cf5 ok\cf9 )\cf5  \cf12 throw\cf5  \cf12 new\cf5  \cf15 \cb3 Error\cf9 \cb3 (\cf10 'Erreur API'\cf9 );\cf5 \cb1 \
+\cb3                 \cb1 \
+\cb3                 \cf12 const\cf5  data \cf9 =\cf5  \cf12 await\cf5  response\cf9 .\cf5 json\cf9 ();\cf5 \cb1 \
+\cb3                 \cf12 return\cf5  data\cf9 .\cf5 candidates\cf9 [\cf16 \cb3 0\cf9 \cb3 ].\cf5 content\cf9 .\cf5 parts\cf9 [\cf16 \cb3 0\cf9 \cb3 ].\cf5 text\cf9 ;\cf5 \cb1 \
+\cb3             \cf9 \}\cf5  \cf12 catch\cf5  \cf9 (\cf5 error\cf9 )\cf5  \cf9 \{\cf5 \cb1 \
+\cb3                 console\cf9 .\cf5 error\cf9 (\cf5 error\cf9 );\cf5 \cb1 \
+\cb3                 \cf12 return\cf5  \cf10 "D\'e9sol\'e9, une erreur est survenue lors de l'analyse."\cf9 ;\cf5 \cb1 \
+\cb3             \cf9 \}\cf5 \cb1 \
+\cb3         \cf9 \}\cf5 \cb1 \
+\
+\cb3         \cf8 // Feature 1: G\'e9n\'e9rateur de Question Webinar\cf5 \cb1 \
+\cb3         \cf12 async\cf5  \cf12 function\cf5  generateQuestion\cf9 ()\cf5  \cf9 \{\cf5 \cb1 \
+\cb3             \cf12 const\cf5  role \cf9 =\cf5  document\cf9 .\cf5 getElementById\cf9 (\cf10 'userRole'\cf9 ).\cf5 value\cf9 ;\cf5 \cb1 \
+\cb3             \cf12 const\cf5  btn \cf9 =\cf5  document\cf9 .\cf5 getElementById\cf9 (\cf10 'btnTextRole'\cf9 );\cf5 \cb1 \
+\cb3             \cf12 const\cf5  resultDiv \cf9 =\cf5  document\cf9 .\cf5 getElementById\cf9 (\cf10 'aiQuestionResult'\cf9 );\cf5 \cb1 \
+\cb3             \cb1 \
+\cb3             \cf12 if\cf5  \cf9 (!\cf5 role\cf9 )\cf5  \cf9 \{\cf5 \cb1 \
+\cb3                 alert\cf9 (\cf10 "Veuillez entrer votre m\'e9tier."\cf9 );\cf5 \cb1 \
+\cb3                 \cf12 return\cf9 ;\cf5 \cb1 \
+\cb3             \cf9 \}\cf5 \cb1 \
+\
+\cb3             btn\cf9 .\cf5 innerText \cf9 =\cf5  \cf10 "G\'e9n\'e9ration..."\cf9 ;\cf5 \cb1 \
+\cb3             btn\cf9 .\cf5 parentElement\cf9 .\cf5 disabled \cf9 =\cf5  \cf12 true\cf9 ;\cf5 \cb1 \
+\cb3             resultDiv\cf9 .\cf5 classList\cf9 .\cf5 remove\cf9 (\cf10 'hidden'\cf9 );\cf5 \cb1 \
+\cb3             resultDiv\cf9 .\cf5 innerHTML \cf9 =\cf5  \cf10 "<span class='animate-pulse'>L'IA r\'e9fl\'e9chit...</span>"\cf9 ;\cf5 \cb1 \
+\
+\cb3             \cf12 const\cf5  prompt \cf9 =\cf5  \cf10 `Tu es un expert en vin et en traitement des eaux. L'utilisateur est un "\cf9 $\{\cf5 role\cf9 \}\cf10 ". G\'e9n\'e8re une seule question courte, intelligente et technique que cette personne devrait poser lors d'un webinar sur la R\'e9utilisation des Eaux Us\'e9es (REUT) en viticulture. La question doit montrer son expertise. R\'e9ponds juste par la question.`\cf9 ;\cf5 \cb1 \
+\
+\cb3             \cf12 const\cf5  text \cf9 =\cf5  \cf12 await\cf5  callGemini\cf9 (\cf5 prompt\cf9 );\cf5 \cb1 \
+\cb3             \cb1 \
+\cb3             resultDiv\cf9 .\cf5 innerHTML \cf9 =\cf5  \cf10 `<strong>Suggestion IA :</strong> "\cf9 $\{\cf5 text\cf9 \}\cf10 "`\cf9 ;\cf5 \cb1 \
+\cb3             btn\cf9 .\cf5 innerText \cf9 =\cf5  \cf10 "G\'e9n\'e9rer"\cf9 ;\cf5 \cb1 \
+\cb3             btn\cf9 .\cf5 parentElement\cf9 .\cf5 disabled \cf9 =\cf5  \cf12 false\cf9 ;\cf5 \cb1 \
+\cb3         \cf9 \}\cf5 \cb1 \
+\
+\cb3         \cf8 // Feature 2: Simulateur d'\'e9conomies\cf5 \cb1 \
+\cb3         \cf12 async\cf5  \cf12 function\cf5  calculateSavings\cf9 ()\cf5  \cf9 \{\cf5 \cb1 \
+\cb3             \cf12 const\cf5  vol \cf9 =\cf5  document\cf9 .\cf5 getElementById\cf9 (\cf10 'waterVolume'\cf9 ).\cf5 value\cf9 ;\cf5 \cb1 \
+\cb3             \cf12 const\cf5  price \cf9 =\cf5  document\cf9 .\cf5 getElementById\cf9 (\cf10 'waterPrice'\cf9 ).\cf5 value\cf9 ;\cf5 \cb1 \
+\cb3             \cf12 const\cf5  btn \cf9 =\cf5  document\cf9 .\cf5 getElementById\cf9 (\cf10 'btnTextSim'\cf9 );\cf5 \cb1 \
+\cb3             \cf12 const\cf5  resultDiv \cf9 =\cf5  document\cf9 .\cf5 getElementById\cf9 (\cf10 'simResult'\cf9 );\cf5 \cb1 \
+\cb3             \cf12 const\cf5  contentDiv \cf9 =\cf5  document\cf9 .\cf5 getElementById\cf9 (\cf10 'simContent'\cf9 );\cf5 \cb1 \
+\
+\cb3             \cf12 if\cf5  \cf9 (!\cf5 vol\cf9 )\cf5  \cf9 \{\cf5 \cb1 \
+\cb3                 alert\cf9 (\cf10 "Veuillez entrer un volume d'eau."\cf9 );\cf5 \cb1 \
+\cb3                 \cf12 return\cf9 ;\cf5 \cb1 \
+\cb3             \cf9 \}\cf5 \cb1 \
+\
+\cb3             \cf8 // UI Loading state\cf5 \cb1 \
+\cb3             btn\cf9 .\cf5 innerText \cf9 =\cf5  \cf10 "Analyse en cours..."\cf9 ;\cf5 \cb1 \
+\cb3             btn\cf9 .\cf5 parentElement\cf9 .\cf5 classList\cf9 .\cf5 add\cf9 (\cf10 'opacity-75'\cf9 ,\cf5  \cf10 'cursor-not-allowed'\cf9 );\cf5 \cb1 \
+\cb3             resultDiv\cf9 .\cf5 classList\cf9 .\cf5 remove\cf9 (\cf10 'hidden'\cf9 );\cf5 \cb1 \
+\cb3             contentDiv\cf9 .\cf5 innerHTML \cf9 =\cf5  \cf10 `<div class="h-20 w-full shimmer rounded"></div>`\cf9 ;\cf5  \cf8 // Skeleton loading\cf5 \cb1 \
+\
+\cb3             \cf12 const\cf5  prompt \cf9 =\cf5  \cf10 `\cf5 \cb1 \
+\pard\pardeftab720\partightenfactor0
+\cf10 \cb3                 Agis comme un expert commercial et \'e9cologique pour ACQUA\'e9cologie.\cf5 \cb1 \
+\cf10 \cb3                 Donn\'e9es client : Consommation annuelle de \cf9 $\{\cf5 vol\cf9 \}\cf10  m3 d'eau, prix \cf9 $\{\cf5 price\cf9 \}\cf10  \'80/m3.\cf5 \cb1 \
+\cf10 \cb3                 Technologie : ACQUA\'e9cologie permet de r\'e9utiliser jusqu'\'e0 89% de cette eau.\cf5 \cb1 \
+\cf10 \cb3                 \cf5 \cb1 \
+\cf10 \cb3                 T\'e2che :\cf5 \cb1 \
+\cf10 \cb3                 1. Calcule le volume \'e9conomis\'e9 (89% du total).\cf5 \cb1 \
+\cf10 \cb3                 2. Calcule l'\'e9conomie financi\'e8re annuelle (volume \'e9conomis\'e9 * prix).\cf5 \cb1 \
+\cf10 \cb3                 3. Donne une comparaison \'e9cologique amusante pour ce volume d'eau (ex: nombre de piscines olympiques, nombre de bouteilles de vin, douches, etc.).\cf5 \cb1 \
+\cf10 \cb3                 \cf5 \cb1 \
+\cf10 \cb3                 Format de r\'e9ponse : Utilise le format Markdown. Sois enthousiaste, bref et percutant. Utilise des emojis.\cf5 \cb1 \
+\cf10 \cb3                 Ne donne pas de d\'e9tails de calculs complexes, donne juste les r\'e9sultats marquants.\cf5 \cb1 \
+\cf10 \cb3             `\cf9 ;\cf5 \cb1 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3             \cf12 const\cf5  text \cf9 =\cf5  \cf12 await\cf5  callGemini\cf9 (\cf5 prompt\cf9 );\cf5 \cb1 \
+\cb3             \cb1 \
+\cb3             \cf8 // Render Markdown\cf5 \cb1 \
+\cb3             contentDiv\cf9 .\cf5 innerHTML \cf9 =\cf5  marked\cf9 .\cf5 parse\cf9 (\cf5 text\cf9 );\cf5 \cb1 \
+\cb3             \cb1 \
+\cb3             \cf8 // Reset UI\cf5 \cb1 \
+\cb3             btn\cf9 .\cf5 innerText \cf9 =\cf5  \cf10 "D\'e9couvrir mes \'e9conomies"\cf9 ;\cf5 \cb1 \
+\cb3             btn\cf9 .\cf5 parentElement\cf9 .\cf5 classList\cf9 .\cf5 remove\cf9 (\cf10 'opacity-75'\cf9 ,\cf5  \cf10 'cursor-not-allowed'\cf9 );\cf5 \cb1 \
+\cb3         \cf9 \}\cf5 \cb1 \
+\cb3     \cf6 </\cf2 script\cf6 >\cf5 \cb1 \
+\
+\cf6 \cb3 </\cf2 body\cf6 >\cf5 \cb1 \
+\cf6 \cb3 </\cf2 html\cf6 >\cf5 \cb1 \
+}
